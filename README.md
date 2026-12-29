@@ -1,5 +1,14 @@
-<h1 align="center">Sai Vamsi Varma Nadimpalli</h1>
-<h3 align="center">Senior SAP Technical Consultant — S/4HANA Migration · SAP BTP & Integration Suite (CPI) · Security & GRC · IAS/IPS · Basis & HANA · MDG</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0a6ed1,50:0077c8,100:38bdf8&height=170&section=header&text=Sai%20Vamsi%20Varma%20Nadimpalli&fontSize=32&fontColor=ffffff&desc=Senior%20SAP%20Technical%20Consultant&descSize=16&descAlignY=62" width="100%"/>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/S%2F4HANA_Migration-0A6ED1?style=for-the-badge" alt="S/4HANA Migration"/>
+  <img src="https://img.shields.io/badge/SAP_BTP-0077C8?style=for-the-badge" alt="SAP BTP"/>
+  <img src="https://img.shields.io/badge/Integration_Suite_CPI-00A99D?style=for-the-badge" alt="Integration Suite / CPI"/>
+  <img src="https://img.shields.io/badge/Security_%26_GRC-E87722?style=for-the-badge" alt="Security and GRC"/>
+  <img src="https://img.shields.io/badge/IAS%2FIPS-7B61FF?style=for-the-badge" alt="IAS/IPS"/>
+  <img src="https://img.shields.io/badge/Basis_%26_HANA-0B7285?style=for-the-badge" alt="Basis and HANA"/>
+  <img src="https://img.shields.io/badge/MDG-C2255C?style=for-the-badge" alt="MDG"/>
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/sai-varma-b2a7a0341/">LinkedIn</a> ·
@@ -53,3 +62,5 @@ Currently a Senior SAP Technical Consultant at CNT Infotech, and a doctoral stud
 ### Currently
 
 Open to SAP contract roles (remote preferred). Available immediately, based in Irving, TX, open to travel and relocation anywhere in the USA.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:0077c8,100:0a6ed1&height=110&section=footer" width="100%"/>
