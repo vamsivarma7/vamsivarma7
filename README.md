@@ -37,6 +37,14 @@ Currently a Senior SAP Technical Consultant at CNT Infotech, and a doctoral stud
 | 80+ PI/PO integration mappings delivered | Wipro Technologies |
 | 25% integration cost reduction through interface consolidation | Wipro Technologies |
 
+### Featured projects
+
+- **[S/4HANA Integration Workstream — Integration Suite (CPI)](https://github.com/vamsivarma7/s4hana-integration-suite-cpi)** — 40+ iFlows built and deployed for a Brownfield S/4HANA migration; ~35% cutover reduction
+- **[SAP IAS/IPS Single Sign-On Implementation](https://github.com/vamsivarma7/sap-ias-ips-sso-implementation)** — SSO rolled out across 12 applications with IAS/IPS
+- **[SAP Security & GRC — SoD Remediation](https://github.com/vamsivarma7/sap-grc-security-sod-remediation)** — 250+ segregation-of-duties conflicts remediated; PFCG role redesign
+- **[ECC to S/4HANA Migration & Stabilisation — Globe Life](https://github.com/vamsivarma7/ecc-s4hana-migration-globe-life)** — 15+ ECC instances; 99.8% data accuracy, 99.99% uptime
+- **[SAP PI/PO Integration Delivery — Wipro](https://github.com/vamsivarma7/sap-pi-po-integration-wipro)** — 80+ integration mappings; 25% integration cost reduction
+
 ### What I work with
 
 - **S/4HANA & ERP** — S/4HANA migration (Brownfield), ECC, RISE with SAP
